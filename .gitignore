@@ -1,7 +1,25 @@
+# Python environment
 venv/
+.venv/
 __pycache__/
 *.pyc
+
+# Environment variables
 .env
+
+# Raw datasets - do not upload
 data/raw/
+
+# Generated processed datasets - keep locally
+data/processed/*.csv
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
 .DS_Store
+Thumbs.db
